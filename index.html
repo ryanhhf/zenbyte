@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZenByte - Digital Declutter Dashboard</title>
+    <meta name="description" content="Regain control of your digital life with one small 5-minute task per day.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <div class="glass-panel">
+        <header>
+          <h1>ZenByte</h1>
+          <p class="subtitle">Your daily digital declutter</p>
+        </header>
+        
+        <main>
+          <div class="streak-container">
+            <span class="streak-icon">🔥</span>
+            <span id="streak-count">0</span> Day Streak
+          </div>
+
+          <div class="task-card">
+            <h2 id="task-title">Loading your task...</h2>
+            <p id="task-description">Take a deep breath.</p>
+            <div class="time-estimate">⏱️ Takes ~5 minutes</div>
+          </div>
+
+          <div class="action-buttons">
+            <button id="complete-btn" class="btn primary-btn">I did it!</button>
+            <button id="ambitious-btn" class="btn secondary-btn hidden">Feeling Ambitious? Get another task.</button>
+          </div>
+        </main>
+        
+        <footer>
+          <p>Progress is saved locally. Stay zen.</p>
+        </footer>
+      </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
